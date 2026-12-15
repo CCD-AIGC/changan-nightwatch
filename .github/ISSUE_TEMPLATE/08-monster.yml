@@ -1,0 +1,28 @@
+name: "设计一只妖"
+description: "给妖怪想一种能被发现、能被利用的习性"
+title: "[妖怪] "
+body:
+  - type: markdown
+    attributes:
+      value: "这里的内容任何人都能看到。请不要贴联系方式、私人照片、未公开工程或没有分享许可的素材。"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "这只妖为什么会出现在长安？"
+      description: "它藏在哪里，行动前有什么征兆？呼噜能发现什么？玩家第二次碰见它，能想出什么新办法？"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "来源、AI 和希望的署名"
+      description: "你做了哪部分？用了 AI 请写工具、参考来源和自己改了什么。引用他人作品请附公开依据。只提点子可写“原创想法”。可用昵称或匿名。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: "发出前请确认"
+      options:
+        - label: "我有权公开这份提案，已经去掉私人信息。试用和正式采用另行确认。"
+          required: true

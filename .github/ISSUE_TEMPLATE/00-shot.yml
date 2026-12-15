@@ -1,0 +1,28 @@
+name: "宣发 MV 分镜与动画"
+description: "用一到三个镜头讲清人停了，影子还在跑"
+title: "[MV 分镜] "
+body:
+  - type: markdown
+    attributes:
+      value: "[读《西市失影》开场的两个拍法](https://github.com/CCD-AIGC/changan-nightwatch/blob/main/briefs/west-market.md)"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "你会把镜头放在哪儿？"
+      description: "谁先动？人在哪一刻停下？观众从哪里发现不对劲？一两句话就够了，也可以附一格自己画的小样。"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "来源、AI 和希望的署名"
+      description: "你做了哪部分？用了 AI 请写工具、参考来源和自己改了什么。引用他人作品请附公开依据。只提点子可写“原创想法”。可用昵称或匿名。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: "发出前请确认"
+      options:
+        - label: "我有权公开这份提案，已经去掉私人信息。试用和正式采用另行确认。"
+          required: true

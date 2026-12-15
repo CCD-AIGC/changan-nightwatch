@@ -1,28 +1,28 @@
-name: "委托"
-description: "讲一件路过西市时遇到的怪事"
+name: "写一桩委托"
+description: "谁来找猎妖人，他隐瞒了什么，玩家能怎么选"
 title: "[委托] "
 body:
   - type: markdown
     attributes:
-      value: "提案公开可见。请勿提交真实身份、联系方式、密钥或无权公开的素材。"
+      value: "这里的内容任何人都能看到。请不要贴联系方式、私人照片、未公开工程或没有分享许可的素材。"
   - type: textarea
     id: idea
     attributes:
-      label: "你的想法或发现"
-      description: "写明异常、玩家能做的动作和两种不同后果。"
+      label: "长安城里，谁碰上了什么怪事？"
+      description: "几句话就好。呼噜发现了什么线索？玩家做哪件事，可能得到哪两种结果？改编古籍请注明篇目。"
     validations:
       required: true
   - type: textarea
     id: source
     attributes:
-      label: "来源与边界"
-      description: "说明原创、许可来源和 AI 参与情况。纯反馈可填无素材。可填希望使用的公开昵称。"
+      label: "来源、AI 和希望的署名"
+      description: "你做了哪部分？用了 AI 请写工具、参考来源和自己改了什么。引用他人作品请附公开依据。只提点子可写“原创想法”。可用昵称或匿名。"
     validations:
       required: true
   - type: checkboxes
     id: visibility
     attributes:
-      label: "公开确认"
+      label: "发出前请确认"
       options:
-        - label: "我有权公开以上内容，知道这是公开讨论。正式采用另行确认。"
+        - label: "我有权公开这份提案，已经去掉私人信息。试用和正式采用另行确认。"
           required: true

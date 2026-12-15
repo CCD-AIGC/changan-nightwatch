@@ -1,28 +1,21 @@
-name: "体验反馈"
-description: "就已公开资料或版本提出一个具体问题"
-title: "[体验反馈] "
+name: "观众和玩家反馈"
+description: "看草案哪儿没看明白，或试玩时在哪儿卡住了"
+title: "[反馈] "
 body:
   - type: markdown
     attributes:
-      value: "提案公开可见。请勿提交真实身份、联系方式、密钥或无权公开的素材。"
+      value: "这里的内容任何人都能看到。请不要贴联系方式、私人照片、未公开工程或没有分享许可的素材。"
   - type: textarea
     id: idea
     attributes:
-      label: "你的想法或发现"
-      description: "标明所看资料或实际版本、设备、如何复现、预期和观察结果。"
-    validations:
-      required: true
-  - type: textarea
-    id: source
-    attributes:
-      label: "来源与边界"
-      description: "说明原创、许可来源和 AI 参与情况。纯反馈可填无素材。可填希望使用的公开昵称。"
+      label: "你看到哪里，产生了什么疑问？"
+      description: "现在看草案就能提意见。请写页面、镜头或版本，以及当时你以为会发生什么。实际玩过再附设备和操作步骤。"
     validations:
       required: true
   - type: checkboxes
     id: visibility
     attributes:
-      label: "公开确认"
+      label: "发出前请确认"
       options:
-        - label: "我有权公开以上内容，知道这是公开讨论。正式采用另行确认。"
+        - label: "我已去掉私人信息，有权公开这条反馈和所附内容。"
           required: true

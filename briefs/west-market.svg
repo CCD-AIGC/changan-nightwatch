@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 310" width="960" height="310" role="img" aria-labelledby="title desc">
+  <title id="title">西市失影 · 追逐路线草图</title>
+  <desc id="desc">街口到朱门前，沿正街看着影子追，或穿过侧巷抢先到。第三盏灯灭前还有机会。</desc>
+  <defs>
+    <linearGradient id="night" x2="0.9" y2="1">
+      <stop stop-color="#182c39"/><stop offset="1" stop-color="#10212c"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffb442" stop-opacity=".36"/><stop offset="1" stop-color="#ffb442" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tiles" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#8eb6b9" stroke-opacity=".08"/>
+    </pattern>
+    <g id="lantern">
+      <circle r="72" fill="url(#light)"/>
+      <path d="M0-37v12m0 50v17" stroke="#ffcb71" stroke-width="3"/>
+      <path d="M-12-24h24M-12 24h24" stroke="#cf884a" stroke-width="6" stroke-linecap="round"/>
+      <rect x="-23" y="-21" width="46" height="42" rx="17" fill="#f9b24e" stroke="#ffd789" stroke-width="2"/>
+      <ellipse rx="11" ry="21" fill="#ffdc87"/>
+      <path d="M-15-18q-13 18 0 36m30-36q13 18 0 36" fill="none" stroke="#bf6039" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect width="960" height="310" rx="14" fill="url(#night)"/>
+  <rect width="960" height="310" rx="14" fill="url(#tiles)"/>
+  <g fill="none" stroke="#b9935b" stroke-width="1.5">
+    <rect x="12" y="12" width="936" height="286" rx="7" stroke-opacity=".55"/>
+    <path d="M12 50h12V24h26V12M910 12v12h26v26h12M12 260h12v26h26v12m860 0v-12h26v-26h12"/>
+  </g>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M145 155h64l82-113h378l82 113h64" stroke="#684e33" stroke-width="13"/>
+    <path d="M145 155h64l82-113h378l82 113h64" stroke="#ffc974" stroke-width="5"/>
+    <path d="M205 158l64 51h422l64-51" stroke="#78d6cb" stroke-width="6" stroke-dasharray="16 10"/>
+    <path d="M558 29l22 13-22 13" stroke="#ffc974" stroke-width="7"/>
+    <path d="M558 196l22 13-22 13" stroke="#78d6cb" stroke-width="7"/>
+  </g>
+  <g fill="#ffda98"><circle cx="207" cy="155" r="8"/><circle cx="753" cy="155" r="8"/></g>
+  <use href="#lantern" x="107" y="154"/><use href="#lantern" x="853" y="154"/>
+  <g font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-weight="600" text-anchor="middle">
+    <g fill="#fff2d7" font-size="35"><text x="107" y="76">街口</text><text x="853" y="76">朱门前</text></g>
+    <text x="480" y="113" font-size="37" fill="#ffda98">正街 · 盯着影子追</text>
+    <text x="480" y="268" font-size="37" fill="#98e3da">侧巷 · 抄近路截住它</text>
+    <g fill="#f4e9cd" font-size="32"><text x="107" y="248">人影分开</text><text x="853" y="248">第三盏灯</text></g>
+  </g>
+</svg>

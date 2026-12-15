@@ -1,28 +1,28 @@
-name: "灯纹"
-description: "给第三盏灯设计一个远看也认得出的标记"
+name: "第三盏灯的猫纹"
+description: "用耳朵、尾巴和轮廓画出一只回头的猫"
 title: "[灯纹] "
 body:
   - type: markdown
     attributes:
-      value: "提案公开可见。请勿提交真实身份、联系方式、密钥或无权公开的素材。"
+      value: "[看尺寸和自测办法](https://github.com/CCD-AIGC/changan-nightwatch/blob/main/briefs/third-lantern.md)"
   - type: textarea
     id: idea
     attributes:
-      label: "你的想法或发现"
-      description: "描述猫的朝向、剪影和缩小后的辨认方法。可只交文字。"
+      label: "你准备怎样让人看出它在回头？"
+      description: "文字就可以。发图请用自己有权公开的透明 PNG 小样。缩到 64 像素，别人看出它朝哪儿了吗？"
     validations:
       required: true
   - type: textarea
     id: source
     attributes:
-      label: "来源与边界"
-      description: "说明原创、许可来源和 AI 参与情况。纯反馈可填无素材。可填希望使用的公开昵称。"
+      label: "来源、AI 和希望的署名"
+      description: "你做了哪部分？用了 AI 请写工具、参考来源和自己改了什么。引用他人作品请附公开依据。只提点子可写“原创想法”。可用昵称或匿名。"
     validations:
       required: true
   - type: checkboxes
     id: visibility
     attributes:
-      label: "公开确认"
+      label: "发出前请确认"
       options:
-        - label: "我有权公开以上内容，知道这是公开讨论。正式采用另行确认。"
+        - label: "我有权公开这份提案，已经去掉私人信息。试用和正式采用另行确认。"
           required: true

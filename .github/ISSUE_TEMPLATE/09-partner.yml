@@ -1,0 +1,35 @@
+name: "伙伴自荐"
+description: "想长期一起做游戏？先挑一件可以搭档的小事"
+title: "[伙伴自荐] "
+body:
+  - type: markdown
+    attributes:
+      value: "这是一份公开自荐。想私下聊，可以先加入长安夜巡共创讨论群（QQ群 1045145732）。不用公开联系方式、真实姓名、简历或保密项目。"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "你最想和我们一起做好哪部分？"
+      description: "说说擅长的方向，想先试哪一个镜头、动作或玩法。用公开昵称就好。"
+    validations:
+      required: true
+  - type: textarea
+    id: work
+    attributes:
+      label: "一件能公开的作品，或一个你会怎么做的例子"
+      description: "贴链接时请说清你负责的部分，有团队作品或 AI 辅助也请说明。"
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: "大概能抽出多少时间？"
+      placeholder: "比如每周一个晚上，或者这段时间先试做一次"
+    validations:
+      required: true
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: "发出前请确认"
+      options:
+        - label: "我明白这是公开自荐，有权分享所附内容。是否合伙以及合作条件另行商量。"
+          required: true
