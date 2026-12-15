@@ -55,10 +55,18 @@
 
 ## 提完建议，接下来呢？
 
+我已经收到了朋友 **破浪** 给《长安猎妖人》提的建议。谢谢你，也欢迎更多朋友来聊聊！
+
 **QQ群里聊想法，GitHub 上把事情记下来。** 不会用 GitHub，搜群号 **1045145732** 就行。也可以直接[看看别人提过什么](https://github.com/CCD-AIGC/changan-nightwatch/issues)，同一个想法接着聊，新点子单开一帖。
 
 我会在原帖说清楚想试哪一版、为什么要改。试用前先征得作者同意，采用后按约定[记下谁做了什么](CREDITS.md)。源文件先留在自己手里。
 
-想长期一起做，可以在群里找我，或[填一份伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml)。带一件能公开的作品，或者讲讲你最想做好的那一小段，以及能投入多少时间。先一起做件小事，看看彼此合不合拍。
+## 想成为合伙人？
+
+可以在群里找我，或[填一份伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml)。带一件能公开的作品，或者讲讲你最想做好的那一小段，以及能投入多少时间。先一起做件小事，看看彼此合不合拍。
+
+**成为合伙人后，我会邀请你加入[项目私有仓](https://github.com/CCD-AIGC/changan-lieyaoren-studio)。** 你能在里面看到《长安猎妖人》的完整项目规划和底层技术路线，和我们一起讨论接下来先做什么、具体怎么实现。
+
+还没收到邀请时，打开链接可能会看到 404。现在就能看的内容在[公开制作路线](STATUS.md)里。
 
 [共创流程与例子](CONTRIBUTING.md) · [用 PR 投稿](submissions/README.md) · [素材规格](docs/asset-guide.md) · [授权与署名](RIGHTS.md) · [讨论约定](CODE_OF_CONDUCT.md)

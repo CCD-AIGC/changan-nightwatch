@@ -39,6 +39,8 @@
 
 如果双方都觉得合拍，也愿意为完整的 3A 游戏长期投入，主创会邀请合适的伙伴谈合伙。负责哪一块、怎么做决定、报酬或分成、作品归属和退出方式，都得在正式合作前谈清楚、写进协议。一次投稿或进群不会自动带来入伙资格、报酬或分成。
 
+正式成为合伙人后，主创会邀请你加入[《长安猎妖人》私有仓](https://github.com/CCD-AIGC/changan-lieyaoren-studio)。接受邀请后，用获邀的 GitHub 账号登录，就能查看完整项目规划和底层技术路线。没有访问权限时，链接可能会显示 404。
+
 请遵守[讨论约定](CODE_OF_CONDUCT.md)，也请先看[授权与署名](RIGHTS.md)。公开区只用昵称就好，别留手机号、个人 QQ 号、证件、合同、密钥或未公开的工程文件。
 
 [回到首页](README.md) · [选择提案表](https://github.com/CCD-AIGC/changan-nightwatch/issues/new/choose)
