@@ -4,19 +4,19 @@ title: "[伙伴自荐] "
 body:
   - type: markdown
     attributes:
-      value: "这是一份公开自荐。想私下聊，可以先加入长安夜巡共创讨论群（QQ群 1045145732）。不用公开联系方式、真实姓名、简历或保密项目。"
+      value: "主创会逐份审核自荐。开发能力较强、创作理念相近的伙伴，会收到加入[项目私有仓](https://github.com/CCD-AIGC/changan-lieyaoren-studio)的邀请。这里公开可见，请勿留下个人联系方式或保密材料。也可以到长安夜巡共创讨论群（QQ群 1045145732）聊。"
   - type: textarea
     id: idea
     attributes:
       label: "你最想和我们一起做好哪部分？"
-      description: "说说擅长的方向，想先试哪一个镜头、动作或玩法。用公开昵称就好。"
+      description: "你想把《长安猎妖人》做成什么样？挑一个想先试的镜头、动作或玩法，说说你希望玩家有什么感受。"
     validations:
       required: true
   - type: textarea
     id: work
     attributes:
       label: "一件能公开的作品，或一个你会怎么做的例子"
-      description: "贴链接时请说清你负责的部分，有团队作品或 AI 辅助也请说明。"
+      description: "说说你负责的部分，遇到了什么开发难题，怎么解决的。没有公开作品也可以写实现思路。用过 AI 请说明它帮了什么忙。"
     validations:
       required: true
   - type: input

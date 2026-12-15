@@ -55,7 +55,7 @@
 
 ## 提完建议，接下来呢？
 
-我已经收到了朋友 **破浪** 给《长安猎妖人》提的建议。谢谢你，也欢迎更多朋友来聊聊！
+谢谢朋友 **[破浪（Pation-Yan）](https://github.com/Pation-Yan)** 给《长安猎妖人》提的建议！也欢迎你来聊聊。
 
 **QQ群里聊想法，GitHub 上把事情记下来。** 不会用 GitHub，搜群号 **1045145732** 就行。也可以直接[看看别人提过什么](https://github.com/CCD-AIGC/changan-nightwatch/issues)，同一个想法接着聊，新点子单开一帖。
 
@@ -63,9 +63,11 @@
 
 ## 想成为合伙人？
 
-可以在群里找我，或[填一份伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml)。带一件能公开的作品，或者讲讲你最想做好的那一小段，以及能投入多少时间。先一起做件小事，看看彼此合不合拍。
+可以在群里找我，或[填一份伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml)。带一件能公开的作品，说说哪部分是你做的。手头没有方便公开的作品，也可以挑一个你想做的玩法，讲讲你准备怎么实现。
 
-**成为合伙人后，我会邀请你加入[项目私有仓](https://github.com/CCD-AIGC/changan-lieyaoren-studio)。** 你能在里面看到《长安猎妖人》的完整项目规划和底层技术路线，和我们一起讨论接下来先做什么、具体怎么实现。
+我会认真审核每一份自荐，看看你解决过哪些开发难题，也想听听你心里的《长安猎妖人》是什么样。
+
+**如果你的开发能力较强，我们的创作理念也相近，我会邀请你加入[项目私有仓](https://github.com/CCD-AIGC/changan-lieyaoren-studio)，一起参与开发。** 你可以在里面查看完整项目规划和底层技术路线。一起做过几轮，彼此都觉得合拍，再坐下来谈长期合伙的事。
 
 还没收到邀请时，打开链接可能会看到 404。现在就能看的内容在[公开制作路线](STATUS.md)里。
 

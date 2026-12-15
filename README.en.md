@@ -20,9 +20,11 @@ How would you show that the hunter has stopped but the shadow hasn’t? [Describ
 
 You can join the QQ group without a GitHub account, or [check existing threads](https://github.com/CCD-AIGC/changan-nightwatch/issues) and open an issue here. We’ll discuss the idea in the thread and agree with the author on what to test. If you’d like to work together long term, tell us what you’d like to try, show us a public example or describe your approach, and let us know how much time you have.
 
-Thanks to my friend **破浪** for sharing suggestions for the game.
+Thanks to my friend **[破浪 (Pation-Yan)](https://github.com/Pation-Yan)** for sharing suggestions for the game.
 
-Once we agree to become partners, I’ll invite you to the [private project repository](https://github.com/CCD-AIGC/changan-lieyaoren-studio). There you can review the full project plan and the technical roadmap behind the game. GitHub may show a 404 page until you accept the invitation and sign in with the invited account.
+I’ll review each application, look at the development problems you’ve solved and ask what you’d like this game to become. If you have strong development skills and we share a creative vision, I’ll invite you to the [private project repository](https://github.com/CCD-AIGC/changan-lieyaoren-studio). There you can see the full project plan and technical roadmap and work on the game with us. Once we’ve worked together, we can decide whether a long-term partnership makes sense.
+
+GitHub may show a 404 page until you accept the invitation and sign in with the invited account.
 
 Only post material you can share publicly. Keep editable files and personal details private. Explain any AI assistance and third-party sources. We’ll agree on permission and credit for each use. A proposal or merged document doesn’t grant commercial rights or guarantee a partnership, payment or revenue share.
 
