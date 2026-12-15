@@ -6,7 +6,8 @@
 
 > **QQ群 · 长安夜巡共创讨论群　`1045145732`**
 >
-> [看第一案](briefs/west-market.md) · [提个想法](https://github.com/CCD-AIGC/changan-nightwatch/issues/new/choose) · [伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml) · [制作进度](STATUS.md) · [English](README.en.md)
+> [看第一案](briefs/west-market.md) · [提个想法](https://github.com/CCD-AIGC/changan-nightwatch/issues/new/choose) · [伙伴自荐](https://github.com/CCD-AIGC/changan-nightwatch/issues/new?template=09-partner.yml)\
+> [制作进度](STATUS.md) · [English](README.en.md)
 
 ## 我们想做一款什么样的游戏
 
