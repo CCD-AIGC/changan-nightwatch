@@ -1,0 +1,11 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.blend*
+*.wav
+*.mp4
+node_modules/
+dist/

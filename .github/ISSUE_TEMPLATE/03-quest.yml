@@ -1,0 +1,28 @@
+name: "委托"
+description: "讲一件路过西市时遇到的怪事"
+title: "[委托] "
+body:
+  - type: markdown
+    attributes:
+      value: "提案公开可见。请勿提交真实身份、联系方式、密钥或无权公开的素材。"
+  - type: textarea
+    id: idea
+    attributes:
+      label: "你的想法或发现"
+      description: "写明异常、玩家能做的动作和两种不同后果。"
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: "来源与边界"
+      description: "说明原创、许可来源和 AI 参与情况。纯反馈可填无素材。可填希望使用的公开昵称。"
+    validations:
+      required: true
+  - type: checkboxes
+    id: visibility
+    attributes:
+      label: "公开确认"
+      options:
+        - label: "我有权公开以上内容，知道这是公开讨论。正式采用另行确认。"
+          required: true
